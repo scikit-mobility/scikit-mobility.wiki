@@ -1,1 +1,3 @@
-Welcome to the scikit-mobility wiki!
+* fork
+* clone 
+etc
