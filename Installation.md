@@ -1,3 +1,2 @@
-Install the library locally in **developer** mode:
-
+## Install skmob locally in **developer** mode:
 `pip install -e .[test]`
